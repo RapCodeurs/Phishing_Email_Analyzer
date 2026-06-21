@@ -1,0 +1,19 @@
+From: "Security Alert" <security@secure-paypal.com>
+To: victim@example.com
+Subject: Urgent: Suspicious activity detected on your account!
+Date: Sat, 20 Jun 2026 14:32:10 +0200
+Return-Path: <attacker@scam-server.xyz>
+Authentication-Results: ://google.com; spf=fail (google.com: domain of attacker@scam-server.xyz does not designate 1.2.3.4 as permitted sender)
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+    <h2>Cher client,</h2>
+    <p>Nous avons détecté une tentative de connexion inhabituelle sur votre compte depuis un autre pays.</p>
+    <p>Pour des raisons de sécurité, votre compte a été temporairement restreint. Vous devez confirmer vos informations d'identification dans les 24 heures sous peine de suspension définitive.</p>
+    <br>
+    <p><a href="http://login-verification-paypal-update.com">Cliquez ici pour débloquer votre compte immédiatement</a></p>
+    <br>
+    <p>Cordialement,<br>L'équipe de support client.</p>
+</body>
+</html>
